@@ -1,3 +1,4 @@
 print('kelokee')
+numero = float(input('Introduce un número real: '))
 a = 6**2
-print('El cuadrado de 6 es {a}')
+print('El cuadrado de {numero} es {a}')
