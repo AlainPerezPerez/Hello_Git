@@ -1,1 +1,1 @@
-print('QUIEN ES DIEGO SNIPER!!!!! (login)')
+print('QUIEN ES DIEGO SNIPER!!!!! v2')
